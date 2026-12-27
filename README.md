@@ -1,1 +1,3 @@
-# git-practiceI am learning Git and Github.
+# git-practice
+
+ I am learning Git and GitHub.
